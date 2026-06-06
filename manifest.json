@@ -1,0 +1,24 @@
+{
+  "name": "番茄钟 - Pomodoro Timer",
+  "short_name": "番茄钟",
+  "description": "简洁高效的番茄工作法计时器",
+  "start_url": "./pomodoro.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#faf9f7",
+  "theme_color": "#e65c4b",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIj48ZGVmcz48cmFkaWFsR3JhZGllbnQgaWQ9ImEiIGN4PSIzMCUiIGN5PSIzMCUiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNmZjZiNGIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNlNjVjNGIiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NCIgZmlsbD0idXJsKCNhKSIvPjxlbGxpcHNlIGN4PSI0MiIgY3k9IjQwIiByeD0iNyIgcnk9IjkiIGZpbGw9IiNmZmZmZmY0MCIgb3BhY2l0eT0iMC41IiB0cmFuc2Zvcm09InJvdGF0ZSgtMjAgNDIgNDApIi8+PHBhdGggZD0iTTM1IDI4IGMwIC00IDctNyAxNS03czE1IDMgMTUgN2MwIDQtNyA4LTE1IDhzLTE1LTQtMTUtOCIgZmlsbD0iIzJkOTQxNiIgZmlsbC1vcGFjaXR5PSIwLjgiLz48cGF0aCBkPSJNNTAgODhhNiA2IDAgMCAwIDIgM2gzYTQgNCAwIDAgMCAzLTN6IiBmaWxsPSIjMmQ5NDE2IiBmaWxsLW9wYWNpdHk9IjAuOCIvPjxyZWN0IHg9IjQ1IiB5PSI4OCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjYiIHJ4PSIzIiBmaWxsPSIjMmQ5NDE2IiBvcGFjaXR5PSIwLjYiLz48L3N2Zz4=",
+      "sizes": "120x120",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48ZGVmcz48cmFkaWFsR3JhZGllbnQgaWQ9ImEiIGN4PSIzMCUiIGN5PSIzMCUiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNmZjZiNGIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNlNjVjNGIiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9Ijk2IiBmaWxsPSIjZmFmOWY3Ii8+PGNpcmNsZSBjeD0iMjU2IiBjeT0iMjQwIiByPSIxODAiIGZpbGw9InVybCgjYSkiLz48ZWxsaXBzZSBjeD0iMTkwIiBjeT0iMTYwIiByeD0iMjQiIHJ5PSIzMiIgZmlsbD0iI2ZmZmZmZjQwIiBvcGFjaXR5PSIwLjUiIHRyYW5zZm9ybT0icm90YXRlKC0yMCAxOTAgMTYwKSIvPjxwYXRoIGQ9Ik0xNDAgMTEwIGMwIC0xMiAyNC0yNCA1NC0yNHM1NCAxMiA1NCAyNGMwIDE0LTI0IDI4LTU0IDI4cy01NC0xNC01NC0yOCIgZmlsbD0iIzJkOTQxNiIgZmlsbC1vcGFjaXR5PSIwLjgiLz48cGF0aCBkPSJNMjIwIDM1MGEyNCAyNCAwIDAgMCA4IDEyaDEyYTE1IDE1IDAgMCAwIDEyLTEyeiIgZmlsbD0iIzJkOTQxNiIgZmlsbC1vcGFjaXR5PSIwLjgiLz48cmVjdCB4PSIxOTYiIHk9IjM1MCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIyNCIgcng9IjEyIiBmaWxsPSIjMmQ5NDE2IiBvcGFjaXR5PSIwLjYiLz48L3N2Zz4=",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
